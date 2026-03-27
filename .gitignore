@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Build / dist
+build/
+dist/
+*.spec
+
+# Playwright
+playwright-report/
+playwright/.cache/
+
+# Misc
+.DS_Store

@@ -1,0 +1,48 @@
+[tool.poetry]
+name = "appdesk"
+version = "0.1.0"
+description = "Desktop automation assistant for Ausbildung/job applications across German portals."
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "appdesk", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyside6 = "^6.7"
+playwright = "^1.41"
+httpx = "^0.25"
+beautifulsoup4 = "^4.12"
+pydantic = "^2.5"
+sqlalchemy = "^2.0"
+cryptography = "^41.0"
+python-dotenv = "^1.0"
+loguru = "^0.7"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.1.8"
+black = "^23.9"
+mypy = "^1.6"
+pytest = "^7.4"
+pytest-asyncio = "^0.21"
+
+[tool.poetry.scripts]
+appdesk = "appdesk.app:main"
+
+[build-system]
+requires = ["poetry-core>=1.6.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "B"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+strict_optional = true
